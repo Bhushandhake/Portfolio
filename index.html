@@ -4,490 +4,374 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BHUSHAN DHAKE - Portfolio</title>
-<script src="https://cdn.tailwindcss.com/3.4.16"></script>
-<script>tailwind.config={theme:{extend:{colors:{primary:'#6366f1',secondary:'#8b5cf6'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<meta name="description" content="BHUSHAN DHAKE — B.Tech Cyber Security student, creative developer and IoT researcher.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
 <link rel="stylesheet" href="index.css">
-<style>
-    body { font-family: 'Outfit', sans-serif; }
-    .hero-bg {
-        background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('assets/hero-bg.png');
-        background-size: cover;
-        background-position: center;
-    }
-    .slider-dot.active {
-        width: 24px !important;
-        background: white !important;
-    }
-</style>
 </head>
-<body class="bg-white">
-<header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
-    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="#" class="text-2xl font-['Pacifico'] text-primary">BHUSHAN DHAKE</a>
-            <nav class="hidden md:flex space-x-8">
-                <a href="#about" class="text-gray-700 hover:text-primary font-medium transition-colors">About</a>
-                <a href="#projects" class="text-gray-700 hover:text-primary font-medium transition-colors">Projects</a>
-                <a href="#skills" class="text-gray-700 hover:text-primary font-medium transition-colors">Skills</a>
-                <a href="#contact" class="text-gray-700 hover:text-primary font-medium transition-colors">Contact</a>
-            </nav>
-            <div class="md:hidden flex items-center">
-                <button class="w-10 h-10 flex items-center justify-center text-gray-700" id="menu-toggle">
-                <i class="ri-menu-line ri-lg"></i>
-            </button>
-        </div>
-    </div>
+<body>
+
+<!-- ═══════════════ NAVBAR ═══════════════ -->
+<header id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">[root@portfolio]</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="nav-link active"><span class="nav-prefix">$</span> HOME</a>
+      <a href="#projects" class="nav-link"><span class="nav-prefix">$</span> PROJECTS</a>
+      <a href="#about" class="nav-link"><span class="nav-prefix">$</span> BIO</a>
+      <a href="#skills" class="nav-link"><span class="nav-prefix">$</span> STACK</a>
+      <a href="#contact" class="nav-link"><span class="nav-prefix">$</span> CONTACT</a>
+    </nav>
+    <a href="#contact" class="nav-execute">&gt; EXECUTE</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
-<section class="hero-bg min-h-screen flex items-center relative overflow-hidden">
-    <div class="container mx-auto px-6 pt-20 relative z-10">
-        <div class="max-w-3xl">
-            <div class="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-6 reveal">
-                <span class="relative flex h-2 w-2 mr-2">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-                </span>
-                Available for new opportunities
-            </div>
-            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight reveal" style="transition-delay: 100ms;">
-                Building <span class="text-gradient">Secure</span> & <br>Creative Digital Worlds
-            </h1>
-            <p class="text-xl text-gray-300 mb-10 leading-relaxed max-w-2xl reveal" style="transition-delay: 200ms;">
-                B.Tech Cyber Security student and Creative Developer. I specialize in blending technical logic with artistic design to create impactful digital experiences.
-            </p>
-            <div class="flex flex-wrap gap-4 reveal" style="transition-delay: 300ms;">
-                <a href="#projects" class="btn-primary">
-                    <i class="ri-code-box-line mr-2"></i>
-                    Explore My Work
-                </a>
-                <a href="#contact" class="btn-outline border-white text-white hover:bg-white/10">
-                    <i class="ri-mail-line mr-1"></i>
-                    Contact Me
-                </a>
-            </div>
-            <div class="flex mt-12 space-x-6 reveal" style="transition-delay: 400ms;">
-                <a target="_blank" href="https://github.com/Bhushandhake" class="text-gray-400 hover:text-white transition-all text-2xl">
-                <i class="ri-github-fill"></i>
-                </a>
-                <a target="_blank" href="https://www.linkedin.com/in/bhushan-dhake-a104ab274?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-gray-400 hover:text-white transition-all text-2xl">
-                <i class="ri-linkedin-fill"></i>
-                </a>
-                <a target="_blank" href="https://www.instagram.com/bh.ushan8378" class="text-gray-400 hover:text-white transition-all text-2xl">
-                <i class="ri-instagram-fill"></i>
-                </a>
-            </div>
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="home" class="hero-section">
+  <div class="tty-window reveal">
+    <div class="tty-bar">
+      <span class="tty-label">tty1</span>
+      <span class="tty-addr">[0x000]</span>
+    </div>
+    <div class="tty-body">
+      <canvas id="matrix-canvas"></canvas>
+      <div class="hero-content">
+        <h1 class="hero-title glitch" data-text="Building Secure &amp; Creative Digital Worlds">
+          Building Secure &amp; Creative<br>Digital Worlds
+        </h1>
+        <p class="hero-sub">&gt; SYSTEM INITIALIZED. EXECUTING PROTOCOL 'PORTFOLIO_V1'.</p>
+        <p class="hero-loading" id="loading-text">LOADING ASSETS... <span id="pct">0%</span></p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-term">&gt; explore</a>
+          <a href="#contact" class="btn-term btn-term-outline">&gt; contact</a>
         </div>
+      </div>
     </div>
-    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-white/50 text-2xl">
-        <i class="ri-arrow-down-s-line"></i>
-    </div>
-</section>
-<section id="about" class="py-24 bg-surface">
-    <div class="container mx-auto px-6">
-        <div class="flex flex-col lg:flex-row items-center gap-16">
-            <div class="w-full lg:w-1/2 reveal">
-                <div class="relative group">
-                    <div class="absolute -inset-4 bg-gradient-to-r from-primary to-secondary rounded-2xl opacity-20 group-hover:opacity-30 transition duration-500 blur-xl"></div>
-                    <img src="Asset\WhatsApp Image 2024-11-20 at 18.06.25_b6ad7b74.jpg" alt="BHUSHAN DHAKE" class="relative rounded-2xl shadow-2xl w-full max-w-md mx-auto aspect-square object-cover">
-                </div>
-            </div>
-            <div class="w-full lg:w-1/2">
-                <h2 class="text-primary font-semibold tracking-wide uppercase mb-3 reveal">About Me</h2>
-                <h3 class="text-4xl font-bold text-gray-900 mb-6 reveal" style="transition-delay: 100ms;">Tech Enthusiast & Creative Developer</h3>
-                <p class="text-lg text-gray-600 mb-6 leading-relaxed reveal" style="transition-delay: 200ms;">
-                    I am currently pursuing my B.Tech in Cyber Security at Sage University. My journey is defined by a deep curiosity for how things work—whether it's the security protocols of a cloud network or the physics engine of a 3D game.
-                </p>
-                <p class="text-lg text-gray-600 mb-8 leading-relaxed reveal" style="transition-delay: 300ms;">
-                    I believe that security doesn't have to be boring and creativity doesn't have to be vulnerable. By merging these two worlds, I build tools and experiences that are as safe as they are engaging.
-                </p>
-                <div class="grid grid-cols-2 gap-8 mb-10 reveal" style="transition-delay: 400ms;">
-                    <div class="flex items-start">
-                        <div class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg text-primary mr-4">
-                            <i class="ri-graduation-cap-line ri-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-gray-900">Education</h4>
-                            <p class="text-gray-600 text-sm">B.Tech Cyber Security</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start">
-                        <div class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg text-primary mr-4">
-                            <i class="ri-map-pin-line ri-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-gray-900">Location</h4>
-                            <p class="text-gray-600 text-sm">Indore, India</p>
-                        </div>
-                    </div>
-                </div>
-                <a href="#contact" class="btn-primary reveal" style="transition-delay: 500ms;">
-                    Let's Connect
-                </a>
-            </div>
-        </div>
-    </div>
+  </div>
 </section>
 
-<section id="projects" class="py-24 bg-white">
-    <div class="container mx-auto px-6">
-        <div class="text-center mb-20">
-            <h2 class="text-primary font-semibold tracking-wide uppercase mb-3 reveal">Featured Project</h2>
-            <h3 class="text-4xl font-bold text-gray-900 reveal" style="transition-delay: 100ms;">Smart Emotion-Aware Clothing</h3>
-            <div class="w-20 h-1.5 bg-gradient-to-r from-primary to-secondary mx-auto mt-6 rounded-full reveal" style="transition-delay: 200ms;"></div>
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="editor-window reveal">
+      <div class="editor-bar">
+        <span class="win-dot red"></span>
+        <span class="win-dot yellow"></span>
+        <span class="win-dot green"></span>
+        <span class="editor-path">user@sys:~/about</span>
+      </div>
+      <div class="editor-body">
+        <!-- Profile picture -->
+        <div class="profile-col">
+          <div class="profile-frame">
+            <img src="assets/profile_pic.jpeg" alt="BHUSHAN DHAKE" class="profile-img">
+          </div>
         </div>
-        
-        <div class="max-w-5xl mx-auto">
-            <div class="glass-card rounded-[32px] overflow-hidden group reveal">
-                <div class="grid grid-cols-1 lg:grid-cols-2">
-                    <!-- Image Gallery -->
-                    <div class="relative h-[400px] lg:h-auto overflow-hidden">
-                        <div class="absolute inset-0 flex transition-transform duration-700 ease-in-out" id="project-slider">
-                            <img src="assets/project_.jpeg" alt="Smart Clothing 1" class="w-full h-full object-cover shrink-0">
-                            <img src="assets/project_othereiamge.jpeg" alt="Smart Clothing 2" class="w-full h-full object-cover shrink-0">
-                        </div>
-                        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex space-x-2">
-                            <button class="w-3 h-1.5 rounded-full bg-white transition-all slider-dot active" onclick="moveSlide(0)"></button>
-                            <button class="w-3 h-1.5 rounded-full bg-white/50 transition-all slider-dot" onclick="moveSlide(1)"></button>
-                        </div>
-                    </div>
-                    
-                    <!-- Content -->
-                    <div class="p-10 lg:p-16 flex flex-col justify-center">
-                        <div class="inline-flex items-center px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-bold uppercase tracking-wider mb-6">
-                            IoT & Healthcare AI
-                        </div>
-                        <h4 class="text-3xl font-bold text-gray-900 mb-6">Mental Health Monitoring System</h4>
-                        <p class="text-lg text-gray-600 mb-8 leading-relaxed">
-                            Developing innovative, smart emotion-aware clothing designed for continuous mental health monitoring. This project integrates biocompatible sensors with advanced AI algorithms to detect real-time physiological signs of emotional distress and provide actionable insights for better mental well-being.
-                        </p>
-                        
-                        <div class="grid grid-cols-2 gap-6 mb-10">
-                            <div>
-                                <h5 class="font-bold text-gray-900 mb-2">Key Tech</h5>
-                                <ul class="text-gray-500 text-sm space-y-1">
-                                    <li>• IoT Bio-sensors</li>
-                                    <li>• Emotion AI</li>
-                                    <li>• Flutter App</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h5 class="font-bold text-gray-900 mb-2">Impact</h5>
-                                <ul class="text-gray-500 text-sm space-y-1">
-                                    <li>• Real-time Alerts</li>
-                                    <li>• Data Privacy</li>
-                                    <li>• Stress Mapping</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="flex flex-wrap gap-4">
-                            <a href="#" class="btn-primary">
-                                <i class="ri-article-line mr-2"></i>
-                                Technical Paper
-                            </a>
-                            <a href="#" class="btn-outline">
-                                <i class="ri-github-line mr-2"></i>
-                                Source Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- Code bio -->
+        <div class="bio-col">
+          <div class="code-line"><span class="ln">01</span><span class="kw">const</span> <span class="fn">Developer</span> = {</div>
+          <div class="code-line"><span class="ln">02</span>&nbsp;&nbsp;role: <span class="str">"B.Tech Cyber Security Student"</span>,</div>
+          <div class="code-line"><span class="ln">03</span>&nbsp;&nbsp;focus: [<span class="str">"IoT"</span>, <span class="str">"Mental Health Tech"</span>],</div>
+          <div class="code-line"><span class="ln">04</span>&nbsp;&nbsp;mission: <span class="str">"To build secure, innovative systems that improve lives."</span>,</div>
+          <div class="code-line"><span class="ln">05</span>&nbsp;&nbsp;status: <span class="val">"READY FOR DEPLOYMENT"</span></div>
+          <div class="code-line"><span class="ln">06</span>}; <span class="cursor-blink">█</span></div>
+          <div class="bio-meta">
+            <div class="bio-tag"><i class="ri-graduation-cap-line"></i> Sage University · B.Tech Cyber Security</div>
+            <div class="bio-tag"><i class="ri-map-pin-line"></i> Indore, India</div>
+            <div class="bio-tag"><i class="ri-mail-line"></i> <a href="mailto:dhakevicky0@gmail.com">dhakevicky0@gmail.com</a></div>
+          </div>
         </div>
+      </div>
     </div>
+  </div>
 </section>
 
-<section id="skills" class="py-24 bg-surface">
-    <div class="container mx-auto px-6">
-        <div class="text-center mb-20">
-            <h2 class="text-primary font-semibold tracking-wide uppercase mb-3 reveal">Knowledge</h2>
-            <h3 class="text-4xl font-bold text-gray-900 reveal" style="transition-delay: 100ms;">Skills & Toolstack</h3>
-            <div class="w-20 h-1.5 bg-gradient-to-r from-primary to-secondary mx-auto mt-6 rounded-full reveal" style="transition-delay: 200ms;"></div>
-        </div>
-
-        <div class="bento-grid">
-            <!-- Languages -->
-            <div class="bento-item lg:col-span-2 reveal">
-                <div class="flex items-center mb-6">
-                    <div class="p-3 bg-primary/10 rounded-xl text-primary mr-4">
-                        <i class="ri-code-s-slash-line ri-xl"></i>
-                    </div>
-                    <h4 class="text-xl font-bold">Programming</h4>
-                </div>
-                <div class="space-y-6">
-                    <div>
-                        <div class="flex justify-between mb-2">
-                            <span class="font-medium">Python</span>
-                            <span class="text-primary">Advanced</span>
-                        </div>
-                        <div class="h-2 w-full bg-gray-100 rounded-full overflow-hidden">
-                            <div class="h-full bg-primary rounded-full transition-all duration-1000" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="flex justify-between mb-2">
-                            <span class="font-medium">C++ & Kotlin</span>
-                            <span class="text-primary">Proficient</span>
-                        </div>
-                        <div class="h-2 w-full bg-gray-100 rounded-full overflow-hidden">
-                            <div class="h-full bg-primary rounded-full transition-all duration-1000" style="width: 80%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Cyber Tools -->
-            <div class="bento-item reveal" style="transition-delay: 100ms;">
-                <div class="flex items-center mb-6">
-                    <div class="p-3 bg-accent/10 rounded-xl text-accent mr-4">
-                        <i class="ri-shield-check-line ri-xl"></i>
-                    </div>
-                    <h4 class="text-xl font-bold">Security</h4>
-                </div>
-                <ul class="space-y-3 text-gray-600">
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-accent mr-2"></i> Wireshark</li>
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-accent mr-2"></i> Autopsy</li>
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-accent mr-2"></i> Nmap</li>
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-accent mr-2"></i> Metasploit</li>
-                </ul>
-            </div>
-
-            <!-- Creative Tools -->
-            <div class="bento-item reveal" style="transition-delay: 200ms;">
-                <div class="flex items-center mb-6">
-                    <div class="p-3 bg-secondary/10 rounded-xl text-secondary mr-4">
-                        <i class="ri-palette-line ri-xl"></i>
-                    </div>
-                    <h4 class="text-xl font-bold">Creative</h4>
-                </div>
-                <ul class="space-y-3 text-gray-600">
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-secondary mr-2"></i> Blender 3D</li>
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-secondary mr-2"></i> Unity</li>
-                    <li class="flex items-center"><i class="ri-checkbox-circle-line text-secondary mr-2"></i> Photoshop</li>
-                </ul>
-            </div>
-
-            <!-- Platforms -->
-            <div class="bento-item lg:col-span-4 reveal" style="transition-delay: 300ms;">
-                <div class="flex items-center justify-between">
-                    <h4 class="text-xl font-bold">Tool Stack</h4>
-                    <div class="flex gap-4">
-                        <div class="flex items-center px-4 py-2 bg-gray-50 rounded-lg border border-gray-100">
-                            <i class="ri-terminal-box-line mr-2 text-primary"></i> Linux
-                        </div>
-                        <div class="flex items-center px-4 py-2 bg-gray-50 rounded-lg border border-gray-100">
-                            <i class="ri-github-line mr-2 text-primary"></i> Git
-                        </div>
-                        <div class="flex items-center px-4 py-2 bg-gray-50 rounded-lg border border-gray-100">
-                            <i class="ri-google-fill mr-2 text-primary"></i> Cloud
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+<section id="projects" class="section-pad">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-prefix">// FEATURED_PROJECT</span>
+      <h2 class="sec-title">Smart Emotion-Aware Clothing</h2>
+      <div class="sec-divider"></div>
     </div>
+
+    <div class="project-card reveal">
+      <!-- Editor bar -->
+      <div class="editor-bar">
+        <span class="win-dot red"></span>
+        <span class="win-dot yellow"></span>
+        <span class="win-dot green"></span>
+        <span class="editor-path">project.iot — Mental Health Monitoring</span>
+      </div>
+      <div class="project-inner">
+        <!-- Slider -->
+        <div class="slider-wrap">
+          <div class="slider-track" id="project-slider">
+            <img src="assets/project_.jpeg" alt="Smart Clothing 1" class="slide-img">
+            <img src="assets/project_othereiamge.jpeg" alt="Smart Clothing 2" class="slide-img">
+          </div>
+          <div class="slider-dots">
+            <button class="sdot active" onclick="moveSlide(0)"></button>
+            <button class="sdot" onclick="moveSlide(1)"></button>
+          </div>
+        </div>
+        <!-- Info -->
+        <div class="project-info">
+          <span class="proj-tag">&gt; IoT &amp; Healthcare AI</span>
+          <h3 class="proj-title">Mental Health Monitoring System</h3>
+          <p class="proj-desc">
+            Developing innovative smart emotion-aware clothing for continuous mental health monitoring.
+            Integrates biocompatible sensors with advanced AI to detect real-time physiological signs
+            of emotional distress and provide actionable insights.
+          </p>
+          <div class="proj-meta-grid">
+            <div>
+              <h4 class="meta-head">// Key Tech</h4>
+              <ul class="meta-list">
+                <li><span class="li-dot"></span>IoT Bio-sensors</li>
+                <li><span class="li-dot"></span>Emotion AI</li>
+                <li><span class="li-dot"></span>Flutter App</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="meta-head">// Impact</h4>
+              <ul class="meta-list">
+                <li><span class="li-dot"></span>Real-time Alerts</li>
+                <li><span class="li-dot"></span>Data Privacy</li>
+                <li><span class="li-dot"></span>Stress Mapping</li>
+              </ul>
+            </div>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="btn-term"><i class="ri-article-line"></i> &gt; paper</a>
+            <a href="https://github.com/Bhushandhake" target="_blank" class="btn-term btn-term-outline"><i class="ri-github-line"></i> &gt; source</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="contact" class="py-24 bg-white relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
-    <div class="container mx-auto px-6 relative z-10">
-        <div class="max-w-5xl mx-auto">
-            <div class="flex flex-col lg:flex-row gap-20">
-                <div class="w-full lg:w-1/3">
-                    <h2 class="text-primary font-semibold tracking-wide uppercase mb-3 reveal">Contact</h2>
-                    <h3 class="text-4xl font-bold text-gray-900 mb-8 reveal" style="transition-delay: 100ms;">Get in Touch</h3>
-                    <p class="text-gray-600 mb-10 reveal" style="transition-delay: 200ms;">I'm currently looking for new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open!</p>
-                    
-                    <div class="space-y-6 reveal" style="transition-delay: 300ms;">
-                        <div class="flex items-center group">
-                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-full text-primary mr-4 group-hover:bg-primary group-hover:text-white transition-all">
-                                <i class="ri-mail-line ri-lg"></i>
-                            </div>
-                            <a href="mailto:dhakevicky0@gmail.com" class="text-gray-700 font-medium group-hover:text-primary transition-colors">dhakevicky0@gmail.com</a>
-                        </div>
-                        <div class="flex items-center group">
-                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-full text-primary mr-4 group-hover:bg-primary group-hover:text-white transition-all">
-                                <i class="ri-phone-line ri-lg"></i>
-                            </div>
-                            <a href="tel:+918821859953" class="text-gray-700 font-medium group-hover:text-primary transition-colors">8821859953</a>
-                        </div>
-                        <div class="flex items-center group">
-                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-full text-primary mr-4 group-hover:bg-primary group-hover:text-white transition-all">
-                                <i class="ri-map-pin-line ri-lg"></i>
-                            </div>
-                            <span class="text-gray-700 font-medium">Indore, India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="w-full lg:w-2/3">
-                    <form class="glass-card p-10 rounded-3xl reveal" style="transition-delay: 400ms;">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-                            <div class="relative">
-                                <label class="block text-sm font-semibold text-gray-700 mb-2">Name</label>
-                                <input type="text" class="w-full px-5 py-4 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Your name">
-                            </div>
-                            <div class="relative">
-                                <label class="block text-sm font-semibold text-gray-700 mb-2">Email</label>
-                                <input type="email" class="w-full px-5 py-4 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Your email">
-                            </div>
-                        </div>
-                        <div class="mb-8">
-                            <label class="block text-sm font-semibold text-gray-700 mb-2">Message</label>
-                            <textarea rows="5" class="w-full px-5 py-4 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Your message"></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary w-full py-5 text-lg">
-                            <i class="ri-send-plane-line mr-2"></i>
-                            Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
+<!-- ═══════════════ SKILLS ═══════════════ -->
+<section id="skills" class="section-pad">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-prefix">// STACK_OVERVIEW</span>
+      <h2 class="sec-title">Skills &amp; Toolstack</h2>
+      <div class="sec-divider"></div>
     </div>
+    <div class="bento-grid">
+      <!-- Programming -->
+      <div class="bento-card span-2 reveal">
+        <div class="bento-head"><span class="bento-icon"><i class="ri-code-s-slash-line"></i></span><span class="kw">// Programming</span></div>
+        <div class="skill-bar-group">
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Python</span><span class="val">Advanced</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:90%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>C++ &amp; Kotlin</span><span class="val">Proficient</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Security -->
+      <div class="bento-card reveal" style="transition-delay:100ms">
+        <div class="bento-head"><span class="bento-icon sec"><i class="ri-shield-check-line"></i></span><span class="fn">// Security</span></div>
+        <ul class="bento-list">
+          <li><span class="li-dot"></span>Wireshark</li>
+          <li><span class="li-dot"></span>Autopsy</li>
+          <li><span class="li-dot"></span>Nmap</li>
+          <li><span class="li-dot"></span>Metasploit</li>
+        </ul>
+      </div>
+      <!-- Creative -->
+      <div class="bento-card reveal" style="transition-delay:200ms">
+        <div class="bento-head"><span class="bento-icon cre"><i class="ri-palette-line"></i></span><span class="str">// Creative</span></div>
+        <ul class="bento-list">
+          <li><span class="li-dot"></span>Blender 3D</li>
+          <li><span class="li-dot"></span>Unity</li>
+          <li><span class="li-dot"></span>Photoshop</li>
+        </ul>
+      </div>
+      <!-- Tool Stack -->
+      <div class="bento-card span-4 reveal" style="transition-delay:300ms">
+        <div class="bento-head"><span class="kw">// Tool_Stack</span></div>
+        <div class="tool-pills">
+          <span class="tool-pill"><i class="ri-terminal-box-line"></i> Linux</span>
+          <span class="tool-pill"><i class="ri-github-line"></i> Git</span>
+          <span class="tool-pill"><i class="ri-google-fill"></i> Cloud</span>
+          <span class="tool-pill"><i class="ri-flutter-line"></i> Flutter</span>
+          <span class="tool-pill"><i class="ri-shield-flash-line"></i> IoT</span>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<footer class="bg-gray-900 text-white py-20">
-    <div class="container mx-auto px-6">
-        <div class="flex flex-col md:flex-row justify-between items-center mb-12">
-            <a href="#" class="text-3xl font-['Pacifico'] text-white mb-8 md:mb-0">BHUSHAN DHAKE</a>
-            <div class="flex space-x-8">
-                <a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a>
-                <a href="#projects" class="text-gray-400 hover:text-white transition-colors">Projects</a>
-                <a href="#skills" class="text-gray-400 hover:text-white transition-colors">Skills</a>
-                <a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a>
-            </div>
-        </div>
-        <div class="border-t border-gray-800 pt-12 flex flex-col md:flex-row justify-between items-center">
-            <p class="text-gray-500 mb-8 md:mb-0">&copy; 2025 BHUSHAN DHAKE. Built with focus on security & creative design.</p>
-            <div class="flex space-x-6">
-                <a target="_blank" href="https://github.com/Bhushandhake" class="w-12 h-12 flex items-center justify-center rounded-xl bg-gray-800 hover:bg-primary transition-all text-xl">
-                    <i class="ri-github-fill"></i>
-                </a>
-                <a target="_blank" href="https://www.linkedin.com/in/bhushan-dhake-a104ab274?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="w-12 h-12 flex items-center justify-center rounded-xl bg-gray-800 hover:bg-primary transition-all text-xl">
-                    <i class="ri-linkedin-fill"></i>
-                </a>
-                <a target="_blank" href="https://www.instagram.com/bh.ushan8378" class="w-12 h-12 flex items-center justify-center rounded-xl bg-gray-800 hover:bg-primary transition-all text-xl">
-                    <i class="ri-instagram-fill"></i>
-                </a>
-            </div>
-        </div>
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact" class="section-pad">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-prefix">// ESTABLISH_CONNECTION</span>
+      <h2 class="sec-title">Get in Touch</h2>
+      <div class="sec-divider"></div>
     </div>
+    <div class="contact-grid">
+      <!-- Info -->
+      <div class="contact-info reveal">
+        <p class="contact-blurb">I'm currently looking for new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open.</p>
+        <div class="contact-links">
+          <a href="mailto:dhakevicky0@gmail.com" class="clink"><span class="clink-icon"><i class="ri-mail-line"></i></span>&gt; dhakevicky0@gmail.com</a>
+          <a href="tel:+918821859953" class="clink"><span class="clink-icon"><i class="ri-phone-line"></i></span>&gt; 8821859953</a>
+          <span class="clink"><span class="clink-icon"><i class="ri-map-pin-line"></i></span>&gt; Indore, India</span>
+        </div>
+        <div class="social-cli">
+          <a href="https://github.com/Bhushandhake" target="_blank" class="cli-link">&gt; github</a>
+          <a href="https://www.linkedin.com/in/bhushan-dhake-a104ab274" target="_blank" class="cli-link">&gt; linkedin</a>
+          <a href="https://www.instagram.com/bh.ushan8378" target="_blank" class="cli-link">&gt; instagram</a>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="contact-form-wrap reveal" style="transition-delay:200ms">
+        <div class="editor-bar">
+          <span class="win-dot red"></span>
+          <span class="win-dot yellow"></span>
+          <span class="win-dot green"></span>
+          <span class="editor-path">send_message.sh</span>
+        </div>
+        <form class="term-form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">&gt; name</label>
+              <input type="text" class="term-input" placeholder="Your name" id="form-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label">&gt; email</label>
+              <input type="email" class="term-input" placeholder="Your email" id="form-email">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">&gt; message</label>
+            <textarea class="term-input" rows="5" placeholder="Your message" id="form-msg"></textarea>
+          </div>
+          <button type="submit" class="btn-term w-full">&gt; send_message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer id="footer">
+  <div class="footer-inner">
+    <a href="#" class="footer-logo">[0x882]</a>
+    <p class="footer-copy">[SYSTEM STATUS: ONLINE] &copy; 2025 Vishal Chakradhari</p>
+    <div class="footer-links">
+      <a href="https://github.com/Bhushandhake" target="_blank" class="cli-link">&gt; GITHUB</a>
+      <a href="https://www.linkedin.com/in/bhushan-dhake-a104ab274" target="_blank" class="cli-link">&gt; LINKEDIN</a>
+      <a href="https://www.instagram.com/bh.ushan8378" target="_blank" class="cli-link">&gt; INSTAGRAM</a>
+    </div>
+  </div>
 </footer>
 
-<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-10 right-10 w-14 h-14 bg-primary text-white rounded-2xl flex items-center justify-center shadow-xl hover:-translate-y-2 transition-all opacity-0 invisible" id="back-to-top">
-    <i class="ri-arrow-up-s-line ri-2x"></i>
-</button>
+<!-- Back to top -->
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">&gt; TOP</button>
 
 <script>
-    // Reveal Animations
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
+/* ─── Matrix Rain ─── */
+const canvas = document.getElementById('matrix-canvas');
+const ctx = canvas.getContext('2d');
+const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*_=+<>';
+const fs = 14;
+let cols = [], drops = [];
+function resizeCanvas() {
+  canvas.width  = canvas.parentElement.offsetWidth;
+  canvas.height = canvas.parentElement.offsetHeight;
+  cols  = Math.floor(canvas.width / fs);
+  drops = Array(cols).fill(1);
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+function drawMatrix() {
+  ctx.fillStyle = 'rgba(10,10,10,0.05)';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.font = fs + 'px "Source Code Pro", monospace';
+  for (let i = 0; i < cols; i++) {
+    const alpha = Math.random() > 0.5 ? 1 : 0.3;
+    ctx.fillStyle = `rgba(0,255,65,${alpha})`;
+    ctx.fillText(chars[Math.floor(Math.random() * chars.length)], i * fs, drops[i] * fs);
+    if (drops[i] * fs > canvas.height && Math.random() > 0.975) drops[i] = 0;
+    drops[i]++;
+  }
+}
+setInterval(drawMatrix, 50);
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
+/* ─── Loading counter ─── */
+let pct = 0;
+const pctEl = document.getElementById('pct');
+const ticker = setInterval(() => {
+  pct += Math.floor(Math.random() * 8) + 2;
+  if (pct >= 100) { pct = 100; clearInterval(ticker); }
+  pctEl.textContent = pct + '%';
+}, 80);
 
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+/* ─── Reveal on scroll ─── */
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('active'); revealObs.unobserve(e.target); } });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
-    // Header & Scroll Progress
-    window.addEventListener('scroll', () => {
-        const header = document.querySelector('header');
-        const backToTop = document.getElementById('back-to-top');
-        
-        if (window.scrollY > 50) {
-            header.classList.add('bg-white/95', 'shadow-lg');
-            header.classList.remove('bg-white/80');
-        } else {
-            header.classList.remove('bg-white/95', 'shadow-lg');
-            header.classList.add('bg-white/80');
-        }
-
-        if (window.scrollY > 500) {
-            backToTop.classList.add('opacity-100', 'visible');
-            backToTop.classList.remove('opacity-0', 'invisible');
-        } else {
-            backToTop.classList.remove('opacity-100', 'visible');
-            backToTop.classList.add('opacity-0', 'invisible');
-        }
-    });
-
-    // Mobile Menu
-    const menuToggle = document.getElementById('menu-toggle');
-    menuToggle.addEventListener('click', () => {
-        const menu = document.createElement('div');
-        menu.className = 'fixed inset-0 bg-gray-900/98 z-[100] flex flex-col items-center justify-center transition-all duration-500';
-        menu.innerHTML = `
-            <button class="absolute top-10 right-10 text-white" id="close-menu">
-                <i class="ri-close-line ri-3x"></i>
-            </button>
-            <nav class="flex flex-col items-center space-y-8">
-                <a href="#about" class="text-3xl text-white font-bold hover:text-primary transition-all">About</a>
-                <a href="#projects" class="text-3xl text-white font-bold hover:text-primary transition-all">Projects</a>
-                <a href="#skills" class="text-3xl text-white font-bold hover:text-primary transition-all">Skills</a>
-                <a href="#contact" class="text-3xl text-white font-bold hover:text-primary transition-all">Contact</a>
-            </nav>
-        `;
-        document.body.appendChild(menu);
-        document.body.style.overflow = 'hidden';
-
-        const closeMenu = () => {
-            menu.classList.add('opacity-0');
-            setTimeout(() => {
-                document.body.removeChild(menu);
-                document.body.style.overflow = '';
-            }, 500);
-        };
-
-        document.getElementById('close-menu').addEventListener('click', closeMenu);
-        menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-    });
-
-    // Smooth Scrolling
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-            const target = document.querySelector(targetId);
-            if (target) {
-                target.scrollIntoView({
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-
-    // Project Slider Logic
-    function moveSlide(index) {
-        const slider = document.getElementById('project-slider');
-        const dots = document.querySelectorAll('.slider-dot');
-        
-        slider.style.transform = `translateX(-${index * 100}%)`;
-        
-        dots.forEach((dot, i) => {
-            if (i === index) {
-                dot.classList.add('active');
-                dot.classList.remove('bg-white/50');
-                dot.classList.add('bg-white');
-            } else {
-                dot.classList.remove('active');
-                dot.classList.add('bg-white/50');
-                dot.classList.remove('bg-white');
-            }
-        });
+/* ─── Navbar scroll ─── */
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+  document.getElementById('back-to-top').classList.toggle('visible', window.scrollY > 500);
+  // active nav link
+  const sections = ['home','projects','about','skills','contact'];
+  sections.forEach(id => {
+    const sec = document.getElementById(id);
+    if (!sec) return;
+    const rect = sec.getBoundingClientRect();
+    if (rect.top <= 80 && rect.bottom > 80) {
+      document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+      const link = document.querySelector(`.nav-link[href="#${id}"]`);
+      if (link) link.classList.add('active');
     }
-</script>
+  });
+});
 
+/* ─── Hamburger ─── */
+const ham = document.getElementById('hamburger');
+const navLinks = document.getElementById('nav-links');
+ham.addEventListener('click', () => {
+  ham.classList.toggle('open');
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  ham.classList.remove('open');
+  navLinks.classList.remove('open');
+}));
+
+/* ─── Smooth Scroll ─── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+
+/* ─── Project Slider ─── */
+function moveSlide(i) {
+  const slider = document.getElementById('project-slider');
+  slider.style.transform = `translateX(-${i * 100}%)`;
+  document.querySelectorAll('.sdot').forEach((d, idx) => d.classList.toggle('active', idx === i));
+}
+</script>
 </body>
 </html>
